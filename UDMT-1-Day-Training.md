@@ -1,6 +1,10 @@
 ### UDMT Requirements
 * Each attendee will need access, and a log in, to test uniform and access to the UDMT tool in test <br>
-* Each attendee will need to have added to their uniform user all the IDMT and UDMT roles  <br>
+* Each attendee will need to have added to their uniform user all the <b><u>IDMT</u></b> and <b><u>UDMT</u></b> roles  <br>
+
+![image](https://github.com/user-attachments/assets/ec2f0f48-c337-4cbb-8b12-a2de31cd1765)
+
+
 
 Once the above is complete, please have all attendees log in to Uniform Test and the UDMT tool, to ensure they can see that all the modules are visible  <br>
 
