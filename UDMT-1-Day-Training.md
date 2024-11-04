@@ -1,3 +1,11 @@
+### UDMT Requirements
+Each attendee will need access, and a log in, to test uniform and access to the UDMT tool in test <br>
+Each attendee will need to have added to their uniform user all the IDMT roles  <br>
+Once the above is complete, please have all attendees log in to Uniform Test and the UDMT tool, to ensure they can see that all the modules are visible  <br>
+
+<b><u>Idox highly recommend the use of dual screens to maximise the delegate experience  </u></b>
+
+
 ### UDMT Course Profile
 ![image](https://github.com/user-attachments/assets/923f74b1-86b2-432b-b85c-c0bbca7a31da)
 ![image](https://github.com/user-attachments/assets/32a21d30-a7f2-4e87-92e3-ff39397e0e1a)
