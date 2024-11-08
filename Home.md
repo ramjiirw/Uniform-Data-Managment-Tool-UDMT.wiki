@@ -1,1 +1,1 @@
-Welcome to the Uniform-UDMT wiki!
+Welcome to the Uniform UDMT wiki!
