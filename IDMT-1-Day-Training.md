@@ -30,5 +30,6 @@ Once the above is complete, please have all attendees log in to Uniform Test and
 
 [Uniform Data Management Tool Profile v2 irw.pdf](https://github.com/user-attachments/files/17616494/Uniform.Data.Management.Tool.Profile.v2.irw.pdf)
 
-
+## Downloadable Copy: Course Powerpoing
+[Uniform Data Management Tool - v1_2 irw.pdf](https://github.com/user-attachments/files/21218531/Uniform.Data.Management.Tool.-.v1_2.irw.pdf)
 
