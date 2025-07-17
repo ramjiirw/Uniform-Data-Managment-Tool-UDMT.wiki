@@ -11,7 +11,7 @@
 
 
 
-Once the above is complete, please have all attendees log in to Uniform Test and the UDMT tool, to ensure they can see that all the modules are visible  <br>
+Once the above is complete, please have all attendees log in to Uniform Test and the UDMT tool in test, to ensure they can see that all the modules are visible  <br>
 
 ![image](https://github.com/user-attachments/assets/52c83877-1d77-44c1-b34c-69b0513e3800)
 
@@ -30,6 +30,6 @@ Once the above is complete, please have all attendees log in to Uniform Test and
 
 [Uniform Data Management Tool Profile v2 irw.pdf](https://github.com/user-attachments/files/17616494/Uniform.Data.Management.Tool.Profile.v2.irw.pdf)
 
-## Downloadable Copy: Course Powerpoint
+## Downloadable Copy: Course PowerPoint
 [Uniform Data Management Tool - v1_2 irw.pdf](https://github.com/user-attachments/files/21218531/Uniform.Data.Management.Tool.-.v1_2.irw.pdf)
 
