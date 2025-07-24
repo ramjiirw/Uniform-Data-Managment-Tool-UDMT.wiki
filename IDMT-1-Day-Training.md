@@ -26,10 +26,10 @@ Once the above is complete, please have all attendees log in to Uniform Test and
 
 
 
-## Downloadable Copy: IDMT Course Profile
+## Download: IDMT Course Profile
 
 [Uniform Data Management Tool Profile v2 irw.pdf](https://github.com/user-attachments/files/17616494/Uniform.Data.Management.Tool.Profile.v2.irw.pdf)
 
-## Downloadable Copy: Course PowerPoint
+## Download: Course PowerPoint
 [Uniform Data Management Tool - v1_2 irw.pdf](https://github.com/user-attachments/files/21218531/Uniform.Data.Management.Tool.-.v1_2.irw.pdf)
 
